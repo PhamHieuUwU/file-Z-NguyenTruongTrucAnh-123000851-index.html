@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Nguyễn Trường Trúc Anh</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #fcefee, #e8f6f3);
+      color: #333;
+    }
+
+    .cv-container {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+      animation: fadeIn 1s ease;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background: #f9f5f7;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      animation: popIn 1.2s ease forwards;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .sidebar h1 {
+      font-size: 22px;
+      margin: 10px 0 5px;
+      color: #444;
+    }
+
+    .sidebar p {
+      font-size: 14px;
+      color: #777;
+      margin: 0 0 20px;
+    }
+
+    .sidebar section {
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .sidebar h2 {
+      font-size: 16px;
+      color: #ff6f91;
+      margin-bottom: 10px;
+      border-left: 4px solid #ff6f91;
+      padding-left: 8px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .sidebar ul li {
+      margin-bottom: 8px;
+    }
+
+    /* Main content */
+    .main {
+      padding: 40px;
+      animation: slideUp 1s ease forwards;
+    }
+
+    .main section {
+      margin-bottom: 30px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s forwards;
+    }
+
+    .main section:nth-of-type(1) { animation-delay: 0.5s; }
+    .main section:nth-of-type(2) { animation-delay: 0.8s; }
+    .main section:nth-of-type(3) { animation-delay: 1.1s; }
+    .main section:nth-of-type(4) { animation-delay: 1.4s; }
+    .main section:nth-of-type(5) { animation-delay: 1.7s; }
+
+    .main h2 {
+      font-size: 18px;
+      color: #6c63ff;
+      margin-bottom: 10px;
+      border-left: 4px solid #6c63ff;
+      padding-left: 8px;
+    }
+
+    .main ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes popIn {
+      from {transform: scale(0);}
+      to {transform: scale(1);}
+    }
+
+    @keyframes slideUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <div class="avatar">
+        <!-- Avatar nhúng trực tiếp bằng Base64 -->
+        <img src="download.jpg" alt="Avatar">
+    </div>
+      <h1>Nguyễn Trường Trúc Anh</h1>
+      <p>UX/UI Designer - Ứng tuyển HaraSocial</p>
+
+      <section>
+        <h2>Thông tin cá nhân</h2>
+        <ul>
+          <li><b>Ngày sinh:</b> 24/01/2005</li>
+          <li><b>Điện thoại:</b> 0123 456 789</li>
+          <li><b>Email:</b> trucanhuwu@gmail.com</li>
+          <li><b>Địa chỉ:</b> Biên Hòa, Đồng Nai</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Kỹ năng</h2>
+        <ul>
+          <li>Digital Marketing</li>
+          <li>E-commerce Platforms</li>
+          <li>UI/UX: Canva, Figma</li>
+          <li>Kỹ năng mềm</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Sở thích</h2>
+        <ul>
+          <li>Đọc sách khởi nghiệp</li>
+          <li>Thiết kế UX/UI</li>
+          <li>Quay dựng TikTok</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+      <section>
+        <h2>Mục tiêu nghề nghiệp</h2>
+        <p>Sinh viên Thương mại điện tử đam mê Digital Marketing, E-commerce và UI/UX. 
+        Mong muốn ứng tuyển vào vị trí UX/UI Designer tại Haravan. 
+        <br><b>3 năm tới:</b> trở thành Trưởng nhóm Digital Marketing, quản lý chiến dịch đa kênh và xây dựng thương hiệu mạnh.</p>
+      </section>
+
+      <section>
+        <h2>Học vấn</h2>
+        <p><b>Đại học Lạc Hồng (2023 – nay)</b><br>
+        Ngành: Thương mại điện tử, GPA: 3.65/4.0<br>
+        Thành tích: Học bổng Xuất sắc 2 năm liên tiếp, E-commerce Innovation Camp 2024<br>
+        Đề tài: “Ứng dụng AI trong tối ưu trải nghiệm khách hàng trên sàn TMĐT”</p>
+      </section>
+
+      <section>
+        <h2>Kinh nghiệm / Dự án</h2>
+        <ul>
+          <li><b>Dự án Marketing Online (2024):</b> +250% follower fanpage, doanh thu online +40%.</li>
+          <li><b>Website TMĐT Mini (2023):</b> WordPress + WooCommerce, giải Nhì E-commerce Showcase.</li>
+          <li><b>Cộng tác viên Haravan Workshop (2023):</b> thu hút 500+ sinh viên.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Giải thưởng / Chứng chỉ</h2>
+        <ul>
+          <li>Giải Nhất Ý tưởng Khởi nghiệp Sinh viên Đồng Nai 2024</li>
+          <li>Chứng chỉ Google Digital Marketing, Meta Blueprint</li>
+          <li>Thành viên CLB Khởi nghiệp & Tình nguyện Mùa hè xanh 2023</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
